@@ -3,7 +3,7 @@
   "bot-account": {
     "username": "Technoblade",
     "password": "AfkBot1234",
-    "type": "online"
+    "type": "offline"
   },
   "server": {
     "ip": "xerova-smp.mcsh.gg",
